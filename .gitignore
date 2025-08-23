@@ -1,0 +1,11 @@
+# Ignore all node_modules in any subproject
+node_modules/
+**/node_modules/
+
+# Ignore all dist folders
+dist/
+**/dist/
+
+# Ignore env files (if needed globally)
+.env
+

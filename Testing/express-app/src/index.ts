@@ -1,6 +1,6 @@
 import express from "express";
 import { z } from "zod";
-import { client } from "./db.js";
+import { prismaClient } from "./__mocks__/db.js";
 
 const sumInput = z.object({
   a: z.number(),
@@ -19,7 +19,7 @@ app.post("/sum", (req, res) => {
   }
   const { a, b } = parsedRequest.data;
   const answer = a + b;
-  client.sum.create({
+  prismaClient.sum.create({
     data: {
       a,
       b,
